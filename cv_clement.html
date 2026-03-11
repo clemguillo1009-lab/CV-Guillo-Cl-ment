@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV | Clément GUILLO</title>
+    <style>
+        :root {
+            --icam-blue: #005691; /* Bleu pro */
+            --accent-color: #3498db;
+            --bg-color: #f8f9fa;
+            --text-main: #2c3e50;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+        }
+
+        .cv-card {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 12px;
+            overflow: hidden;
+            display: grid;
+            grid-template-columns: 300px 1fr;
+        }
+
+        /* Colonne de gauche (Sidebar) */
+        .sidebar {
+            background-color: var(--icam-blue);
+            color: white;
+            padding: 40px 30px;
+        }
+
+        .profile-title h1 { margin: 0; font-size: 2em; text-transform: uppercase; }
+        .profile-title p { font-size: 1.1em; opacity: 0.9; margin-top: 5px; }
+
+        .contact-info { margin-top: 40px; }
+        .contact-info h3 { border-bottom: 1px solid rgba(255,255,255,0.3); padding-bottom: 5px; }
+        .contact-info p { font-size: 0.9em; margin: 10px 0; }
+
+        /* Colonne de droite (Contenu) */
+        .main-content { padding: 40px; }
+
+        section { margin-bottom: 30px; }
+        h2 { 
+            color: var(--icam-blue); 
+            border-bottom: 2px solid var(--accent-color);
+            display: inline-block;
+            margin-bottom: 20px;
+            font-size: 1.3em;
+        }
+
+        .exp-item { margin-bottom: 20px; }
+        .exp-header { display: flex; justify-content: space-between; font-weight: bold; color: #333; }
+        .exp-date { color: var(--accent-color); font-size: 0.9em; }
+        .exp-desc { font-size: 0.95em; margin-top: 5px; padding-left: 15px; border-left: 2px solid #eee; }
+
+        .badge {
+            background: #e1ecf4;
+            color: var(--icam-blue);
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.85em;
+            display: inline-block;
+            margin: 5px;
+            font-weight: bold;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .cv-card { grid-template-columns: 1fr; }
+            .sidebar { text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="cv-card">
+    <aside class="sidebar">
+        <div class="profile-title">
+            <h1>Clément<br>GUILLO [cite: 1]</h1>
+            <p>Étudiant Ingénieur ICAM [cite: 2]</p>
+        </div>
+
+        <div class="contact-info">
+            <h3>COORDONNÉES [cite: 4]</h3>
+            <p>📍 13 bis chemin de Guehuet [cite: 5]<br>56610 Arradon [cite: 6]</p>
+            <p>📞 07 69 93 43 62 [cite: 7]</p>
+            <p>📧 clement.guillo@2028.icam.fr [cite: 15]</p>
+            <p>🚗 Permis de conduire [cite: 23]</p>
+            <p>🎂 19 ans [cite: 16]</p>
+        </div>
+
+        <div class="contact-info">
+            <h3>CENTRES D'INTÉRÊT [cite: 27]</h3>
+            <p><strong>Athlétisme [cite: 28] :</strong> Saut à la perche (6x Champion de Bretagne) </p>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <section>
+            <h2>Objectif </h2>
+            <p>Recherche une alternance de 3 ans à partir du 1er septembre 2025 dans le cadre du cycle ingénieur en apprentissage. </p>
+        </section>
+
+        <section>
+            <h2>Expériences Professionnelles [cite: 8]</h2>
+            
+            <div class="exp-item">
+                <div class="exp-header">
+                    <span>Baxter Pluvigner - Stage Factory Team [cite: 11]</span>
+                    <span class="exp-date">2024</span>
+                </div>
+                <div class="exp-desc">
+                    8 semaines au sein de la ligne de production de lits médicalisés (Opérateur et mission). [cite: 11]
+                </div>
+            </div>
+
+            <div class="exp-item">
+                <div class="exp-header">
+                    <span>Les Terrasses d'Arradon - Serveur [cite: 9, 10]</span>
+                    <span class="exp-date">Été 2023 - 2024</span>
+                </div>
+                <div class="exp-desc">
+                    Dressage, prise de commandes, service, encaissement. [cite: 10]
+                </div>
+            </div>
+
+            <div class="exp-item">
+                <div class="exp-header">
+                    <span>Commune d'Arradon - Agent [cite: 14, 24, 25]</span>
+                    <span class="exp-date">2022 - 2023</span>
+                </div>
+                <div class="exp-desc">
+                    Services techniques (réparations) [cite: 26], surveillance cantine et entretien crèche. [cite: 12, 13, 15]
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Formation & Diplômes [cite: 17, 19]</h2>
+            <div class="exp-item">
+                <div class="exp-header">
+                    <span>ICAM Bretagne [cite: 18]</span>
+                    <span class="exp-date">En cours</span>
+                </div>
+                <p>Cycle ingénieur par apprentissage. [cite: 18]</p>
+            </div>
+            <div class="exp-item">
+                <div class="exp-header">
+                    <span>Baccalauréat Scientifique [cite: 20]</span>
+                    <span class="exp-date">Mention Bien</span>
+                </div>
+                <p>Spécialités Mathématiques, Physique-Chimie et SVT. Option Maths Expertes. [cite: 21, 22]</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Atouts</h2>
+            <div class="badge">Rigueur technique</div>
+            <div class="badge">Esprit d'équipe</div>
+            <div class="badge">Persévérance (Saut à la perche)</div>
+            <div class="badge">Polyvalence</div>
+        </section>
+    </main>
+</div>
+
+</body>
+</html>
